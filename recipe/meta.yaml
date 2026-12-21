@@ -1,4 +1,4 @@
-{% set version = "26.0.0" %}
+{% set version = "27.0.0" %}
 {% set version_major = version.split(".")[0] %}
 {% set version_minor = version.split(".")[1] %}
 
@@ -9,7 +9,7 @@ package:
 source:
   url: https://www.apache.org/dyn/closer.lua/arrow/arrow-{{ version }}/apache-arrow-{{ version }}.tar.gz?action=download
   fn: apache-arrow-{{ version }}.tar.gz
-  sha256: b153ef472dd89ef4cb84867ca238f2a3a9347d8f4a78913d16ca2201606f0425
+  sha256: ba2fa116c48f99f16566729bdf9f97da38b639916ba1c6988abbb51915f4f33e
 
 build:
   number: 0
